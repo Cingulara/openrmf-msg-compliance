@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <cci_list
 	xmlns="http://iase.disa.mil/cci">
 	<metadata>
-		<version>2025-09-19</version>
-		<publishdate>2025-09-19</publishdate>
+		<version>2026-12-14</version>
+		<publishdate>2026-12-14</publishdate>
 	</metadata>
 	<cci_items>
 		<cci_item id="CCI-000001">
@@ -6197,7 +6197,7 @@
 			<references>
 				<reference creator="NIST" title="NIST SP 800-53" version="3" location="http://csrc.nist.gov/publications/PubsSPs.html" index="CP-4 (4)" />
 				<reference creator="NIST" title="NIST SP 800-53A" version="1" location="http://csrc.nist.gov/publications/PubsSPs.html" index="CP-4 (4).1" />
-				<reference creator="NIST" title="NIST SP 800-53 Revision 4" version="4" location="http://csrc.nist.gov/publications/PubsSPs.html" index="CP-4 (4)4" />
+				<reference creator="NIST" title="NIST SP 800-53 Revision 4" version="4" location="http://csrc.nist.gov/publications/PubsSPs.html" index="CP-4 (4)" />
 				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="CP-4 (4)" />
 			</references>
 		</cci_item>
@@ -31558,7 +31558,7 @@
 			<status>draft</status>
 			<publishdate>2013-07-11</publishdate>
 			<contributor>DISA FSO</contributor>
-			<definition>Defines the user-installed software that is to have its integrity verified prior to execution.</definition>
+			<definition>Defines the software that is to have its integrity verified prior to execution.</definition>
 			<type>policy</type>
 			<references>
 				<reference creator="NIST" title="NIST SP 800-53 Revision 4" version="4" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-7 (12)" />
@@ -31569,7 +31569,7 @@
 			<status>draft</status>
 			<publishdate>2013-07-11</publishdate>
 			<contributor>DISA FSO</contributor>
-			<definition>Require that the integrity of organization-defined user-installed software be verified prior to execution.</definition>
+			<definition>Require that the integrity of organization-defined software be verified prior to execution.</definition>
 			<type>policy</type>
 			<references>
 				<reference creator="NIST" title="NIST SP 800-53 Revision 4" version="4" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-7 (12)" />
@@ -54568,6 +54568,7 @@
 			<publishdate>2022-03-07</publishdate>
 			<contributor>DISA</contributor>
 			<definition>Employ automated mechanisms to integrate intrusion detection mechanisms into access control mechanisms.</definition>
+			<type>policy</type>
 			<type>technical</type>
 			<references>
 				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-4 (3)" />
@@ -54578,6 +54579,7 @@
 			<publishdate>2022-03-07</publishdate>
 			<contributor>DISA</contributor>
 			<definition>Employ automated mechanisms to integrate intrusion detection mechanisms into flow control mechanisms.</definition>
+			<type>policy</type>
 			<type>technical</type>
 			<references>
 				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-4 (3)" />
@@ -56591,6 +56593,126 @@
 			<type>technical</type>
 			<references>
 				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="IA-13 (03) (f)" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005170">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Require the developer of the system, system component, or system service to use organization-defined secure logging format to log organization-defined event types at organization-defined level of detail.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-15 (13)" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005171">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Defines organization-defined cyber resiliency goals for organizational systems, system components, or system services to achieve cyber resiliency.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-24 a 1" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005172">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Defines organization-defined cyber resiliency objectives for organizational systems, system components, or system services to achieve cyber resiliency.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-24 a 2" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005173">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Defines organization-defined cyber resiliency techniques for organizational systems, system components, or system services to achieve cyber resiliency.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-24 a 3" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005174">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Defines organization-defined cyber resiliency implementation approaches for organizational systems, system components, or system services to achieve cyber resiliency.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-24 a 4" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005175">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Defines organization-defined cyber resiliency design principles for organizational systems, system components, or system services to achieve cyber resiliency.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-24 a 5" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005176">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Implement the selected cyber resiliency goals, objectives, techniques, implementation approaches, and design principles as part of an organizational risk management process or systems security engineering process are reviewed.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-24 b" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005177">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Conduct root cause analysis to identify the underlying causes of issues or failures.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-2 (7) (a)" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005178">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Develop actions to address the root cause of the issue or failure.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-2 (7) (b)" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005179">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Monitor the actions implemented to address the root cause of the issue or failure for effectiveness.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-2 (7) (c)" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005180">
+			<status>draft</status>
+			<publishdate>2026-07-09</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Implement actions to address the root cause of the issue or failure.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SI-2 (7) (c)" />
+			</references>
+		</cci_item>
+		<cci_item id="CCI-005182">
+			<status>draft</status>
+			<publishdate>2026-07-14</publishdate>
+			<contributor>DISA</contributor>
+			<definition>Design organizational systems, system components, or system services to achieve cyber resiliency by addressing the selected cyber resiliency goals, objectives, techniques, implementation approaches, and design principles as part of the design.</definition>
+			<type>policy</type>
+			<references>
+				<reference creator="NIST" title="NIST SP 800-53 Revision 5" version="5" location="http://csrc.nist.gov/publications/PubsSPs.html" index="SA-24 a" />
 			</references>
 		</cci_item>
 	</cci_items>
