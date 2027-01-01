@@ -1,4 +1,4 @@
-VERSION ?= 1.14.01
+VERSION ?= 1.15.00
 NAME ?= "openrmf-msg-compliance"
 AUTHOR ?= "Dale Bingham"
 NO_CACHE ?= true
@@ -26,8 +26,7 @@ clean:
 version:
 	@echo ${VERSION}
 
-dockerhub:
-	docker tag $(NAME)\:$(VERSION) ${DOCKERHUB_ACCOUNT}\/$(NAME)\:$(VERSION)
-	docker push ${DOCKERHUB_ACCOUNT}\/$(NAME)\:$(VERSION)
+dockerhub:	
+	docker buildx build --platform linux/amd64,linux/arm64 --no-cache=$(NO_CACHE) -t docker.io/${DOCKERHUB_ACCOUNT}\/$(NAME):$(VERSION) --push .
 
 DEFAULT: build
