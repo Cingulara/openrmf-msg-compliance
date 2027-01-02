@@ -21,5 +21,5 @@ XML file and redeploy.
 * The C# NATS.Net library 
 
 ## Making your local Docker image
-* make build
-* make latest
+* make docker
+* make dockerhub
